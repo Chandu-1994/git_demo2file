@@ -1,1 +1,3 @@
 i am fix the file wich add in git
+
+I have fixes the one bugs
