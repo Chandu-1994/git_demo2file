@@ -1,1 +1,5 @@
 one bugs are fixed
+
+
+
+ADd footer note
